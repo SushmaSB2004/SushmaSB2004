@@ -1,7 +1,7 @@
 ## Hi there 👋 I am Sushma Bharamade
 
 
-  Aspiring Full Stack Developer | Java Developer
+Backend Developer| Aspiring Full-Stack Developer
 
 💻 Passionate about building web applications and solving real-world problems.
 
