@@ -1,4 +1,12 @@
-#  Sushma Bharamade
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=45&text=HEY%20THERE,%20I'M&fontSize=17&fontColor=A78BFA&fontAlignY=65" />
+
+  <br>
+
+  <h1 style="color:#A78BFA;">Sushma Bharamade</h1>
+
+  <p>Backend Trainee at Kutumbinfo | Aspiring Full Stack Java Developer</p>
+</div>
 
 <div align="center">
 
