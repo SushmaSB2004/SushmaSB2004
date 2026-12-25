@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Sushma Bharamade
 
-### Aspiring Full Stack Java Developer | 2026 Graduate
+### Backend trainee | Aspiring Full Stack Java Developer | 2026 Graduate
 
-📍 Belagavi, Karnataka, India
+📍 Belagavi, Bengalore, Karnataka, India
 
 ---
 
