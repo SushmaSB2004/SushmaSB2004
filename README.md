@@ -1,110 +1,164 @@
+#  Sushma Bharamade
 
-# 👋 Hi, I'm Sushma Bharamade
+<div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=8A2BE2&center=true&vCenter=true&width=700&lines=Backend+Trainee+%40+Kutumbinfo;Aspiring+Full+Stack+Java+Developer;Passionate+about+Building+Applications)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Backend+Trainee+%40+Kutumbinfo;Aspiring+Full+Stack+Java+Developer;Java+%7C+Spring+Boot+%7C+React.js;Turning+Ideas+Into+Applications" alt="Typing SVG" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Backend_Trainee-Kutumbinfo-blueviolet?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Graduate-2026-blue?style=for-the-badge" />
-</p>
+<br/>
 
-📍 Belagavi, Karnataka, India
+<img src="https://img.shields.io/badge/Experience-Backend%20Trainee-8A2BE2?style=flat-square" />
+<img src="https://img.shields.io/badge/Graduation-2026-6366F1?style=flat-square" />
+<img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-EC4899?style=flat-square" />
+
+<br/><br/>
+
+<a href="https://github.com/SushmaSB2004">GitHub</a> •
+<a href="https://www.linkedin.com/in/sushma-bharamade-6491a22a1/">LinkedIn</a> •
+<a href="https://leetcode.com/u/SushmaSB1/">LeetCode</a>
+
+</div>
 
 ---
 
-## 🌟 About Me
+##  About Me
 
-I'm an aspiring Full Stack Java Developer and a 2026 Computer Science Engineering graduate from Hirasugar Institute of Technology, Nidasoshi.
+Hello! I'm **Sushma Bharamade**, a Computer Science Engineering graduate from Hirasugar Institute of Technology, Nidasoshi.
 
-- 💼 Currently working as a Backend Trainee at Kutumbinfo.
-- 💻 Interested in backend and full-stack development.
-- 🌱 Learning new technologies and improving my skills.
-- 🚀 Passionate about developing real-world applications.
+I'm passionate about software development and enjoy creating responsive, user-friendly applications.
 
-## 💼 Experience
+- Working as a **Backend Trainee at Kutumbinfo**
+- Aspiring Full Stack Java Developer
+- Exploring backend technologies and modern web development
+- Interested in problem-solving and learning new technologies
+- Building projects that solve real-world problems
 
-**Backend Trainee | Kutumbinfo**
+##  Professional Journey
 
-Currently gaining practical experience in backend development, strengthening my programming skills, and learning through real-world development activities.
+<div align="center">
 
-## 🛠️ Technical Skills
+### 💜 Backend Trainee | Kutumbinfo
+
+*Currently working*
+
+</div>
+
+Gaining practical experience in backend development, strengthening programming fundamentals, and learning through real-world development activities.
+
+---
+
+## My Tech Stack
+
+<div align="center">
 
 **Languages**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+<img src="https://skillicons.dev/icons?i=java,js,python,c" />
 
-**Frontend**
+<br/><br/>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+**Frontend Development**
 
-**Backend and Database**
+<img src="https://skillicons.dev/icons?i=html,css,react,bootstrap" />
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+<br/><br/>
 
-**Tools**
+**Backend Development**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<img src="https://skillicons.dev/icons?i=spring,nodejs" />
 
-## 🚀 My Projects
+<br/><br/>
 
-### 1. DevHub – Developer Collaboration Platform
-A platform to manage projects, tasks, deadlines, bugs, reusable code snippets, and API testing.
+**Database & Developer Tools**
 
-**Technologies:** Java, Spring Boot, React.js, MySQL
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,postman" />
 
-[🔗 View Project](https://github.com/SushmaSB2004/DevHub)
-
-### 2. MedReminder System
-An application designed to help users manage medicine schedules and reminders.
-
-**Technologies:** Java, Spring Boot, H2
-
-[🔗 View Project](https://github.com/SushmaSB2004/MedReminder1)
-
-### 3. Food Delivery System
-A web application for exploring food items and managing food orders.
-
-**Technologies:** Java, Spring Boot, MySQL, HTML, CSS, JavaScript
-
-[🌐 Live Demo](https://food-delivering-system.vercel.app/)
-
-### 4. Park Ticketing System
-A Java-based amusement park ticket booking system.
-
-[🔗 View Project](https://github.com/SushmaSB2004/Park-Ticketing-System)
-
-### 5. AI-Based Placement Preparation System
-A Python-based project focused on placement preparation.
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SushmaSB2004&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SushmaSB2004&layout=compact&theme=tokyonight&hide_border=true)
-
-## 🤝 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sushma-bharamade-6491a22a1/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/SushmaSB2004)
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/SushmaSB1/)
-
-📧 **Email:** sushmabharamade87@gmail.com
+</div>
 
 ---
 
-<p align="center">
-  ⭐ Thanks for visiting my profile! ⭐
-</p>
+## 🚀 Projects I've Built
+
+### 💻 01. DevHub
+**Developer Collaboration Platform**
+
+A platform to organize projects, tasks, deadlines, bugs, reusable code snippets, and API testing.
+
+`Java` `Spring Boot` `React.js` `MySQL`
+
+🔗 [Explore DevHub](https://github.com/SushmaSB2004/DevHub)
+
+### 💊 02. MedReminder System
+
+An application designed to help users manage medicine schedules and reminders.
+
+`Java` `Spring Boot` `H2`
+
+🔗 [Explore MedReminder](https://github.com/SushmaSB2004/MedReminder1)
+
+### 🍔 03. Food Delivery System
+
+A web application for exploring food items and managing food orders.
+
+`Java` `Spring Boot` `MySQL` `HTML` `CSS` `JavaScript`
+
+🌐 [View Live Project](https://food-delivering-system.vercel.app/)
+
+### 🎢 04. Park Ticketing System
+
+A Java-based amusement park ticket booking system.
+
+`Java`
+
+🔗 [Explore Project](https://github.com/SushmaSB2004/Park-Ticketing-System)
+
+### 🤖 05. AI-Based Placement Preparation System
+
+A Python-based project focused on placement preparation.
+
+`Python`
+
+---
+
+## 📊 GitHub Overview
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SushmaSB2004&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SushmaSB2004&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=SushmaSB2004&theme=tokyonight&hide_border=true&border_radius=12" />
+
+</div>
+
+---
+
+## 🌐 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/sushma-bharamade-6491a22a1/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/SushmaSB2004">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://leetcode.com/u/SushmaSB1/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
+<br/><br/>
+
+📧 **sushmabharamade87@gmail.com**
+
+<br/>
+
+### 💜 Thanks for visiting my profile!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:6366F1,100:EC4899&height=120&section=footer" />
+
+</div>
