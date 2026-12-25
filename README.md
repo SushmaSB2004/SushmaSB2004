@@ -17,6 +17,13 @@ I enjoy building responsive and user-friendly applications, solving problems, an
 - 🌱 Currently improving my development and problem-solving skills
 - 🚀 Passionate about building real-world projects
 
+
+## 💼 Current Experience
+
+**Backend Trainee – Kutumbinfo**
+
+Currently working as a Backend Trainee at Kutumbinfo, gaining practical experience in backend development, improving my programming skills, and learning to build real-world applications.
+
 ## 🛠️ Technical Skills
 
 **Languages:** Java, JavaScript, Python, C
